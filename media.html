@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculando média</title>
+</head>
+
+<body>
+
+    <script>
+
+        let nota1 = parseFloat(prompt("Digite a nota 1:"));
+        let nota2 = parseFloat(prompt("Digite a nota 2:"));
+        let nota3 = parseFloat(prompt("Digite a nota 3:"));
+        let nota4 = parseFloat(prompt("Digite a nota 4:"));
+        let media = (nota1 + nota2 + nota3 + nota4) / 4;
+
+        if (media <= 4) {
+            alert("Sua média é " + media.toFixed(2) + ". Você foi Reprovado!!!");
+        } else if (media >= 6) {
+            alert("Sua média é " + media.toFixed(2) + ". Você foi Aprovado!!!");
+        } else {
+            alert("Sua média é " + media.toFixed(2) + ". Você está de recuperação!!!");
+        }
+
+
+    </script>
+
+</body>
+
+</html>

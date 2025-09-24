@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Calculadora de Idade</title>
+</head>
+
+<body>
+  <script>
+
+
+    let anoAtual = parseInt(prompt("Em que ano estamos?"));
+    let anoNascimento = parseInt(prompt("Em que ano você nasceu?"));
+    let acompanhante = prompt("Digite S para sim ou N para não, para acompanhante:").toLowerCase();
+
+    let idade = anoAtual - anoNascimento;
+
+    if (idade >= 18) {
+      alert("Você tem " + idade + " anos e pode assistir ao filme!");
+    } else if (acompanhante === "s") {
+      alert("Você tem " + idade + " anos, está acompanhado, pode assistir ao filme.");
+    } else if (acompanhante === "n") {
+      alert("Você tem " + idade + " anos e não pode assistir ao filme.");
+    } else {
+      alert("Resposta inválida para acompanhante. Por favor, digite 'S' ou 'N'.");
+    }
+
+
+
+  </script>
+
+</body>
+
+</html>

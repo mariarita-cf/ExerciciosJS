@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparação de Altura</title>
+</head>
+
+<body>
+    <h1>Comparador de alturas</h1>
+    <button onclick="altura()">Iniciar comparação</button>
+
+    <script>
+        function altura() {
+            let altura1 = parseFloat(prompt("Digite a altura da primeira pessoa (em metros):"));
+            let altura2 = parseFloat(prompt("Digite a altura da segunda pessoa (em metros):"));
+
+            if (isNaN(altura1) || isNaN(altura2)) {
+                alert("Você não digitou uma altura válida.");
+            } else if (altura1 === altura2) {
+                alert("Ambos têm a mesma altura!");
+            } else if (altura1 > altura2) {
+                alert("A primeira pessoa é mais alta.");
+            } else {
+                alert("A segunda pessoa é mais alta.");
+            }
+        }
+    </script>
+</body>
+
+</html>
